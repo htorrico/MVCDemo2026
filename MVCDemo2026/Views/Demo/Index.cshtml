@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reporte de Alumno</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .container {
+            width: 600px;
+            margin: auto;
+            background-color: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .row {
+            display: flex;
+            border-bottom: 1px solid #ddd;
+        }
+
+            .row:last-child {
+                border-bottom: none;
+            }
+
+        .label {
+            width: 40%;
+            background-color: #eef2f5;
+            padding: 14px;
+            font-weight: bold;
+            color: #34495e;
+        }
+
+        .value {
+            width: 60%;
+            padding: 14px;
+            color: #333;
+        }
+
+        .aprobado {
+            color: green;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Reporte de Alumno</h1>
+
+        <div class="card">
+            <div class="row">
+                <div class="label">Nombre</div>
+                <div class="value">Juan Pérez</div>
+            </div>
+
+            <div class="row">
+                <div class="label">Curso</div>
+                <div class="value">Desarrollo de Software</div>
+            </div>
+
+            <div class="row">
+                <div class="label">Nota</div>
+                <div class="value">18</div>
+            </div>
+
+            <div class="row">
+                <div class="label">Estado</div>
+                <div class="value aprobado">Aprobado</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Reporte generado automáticamente
+        </div>
+    </div>
+
+</body>
+</html>
